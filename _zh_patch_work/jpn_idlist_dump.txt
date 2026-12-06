@@ -1,0 +1,2292 @@
+00000	Reserve00
+00001	abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_
+00002	
+00003	abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_
+00004	Reserve01
+00005	!"#$%&'()=~|\^-@[;:],./\`{+*}<>?_
+00006	
+00007	!"#$%&'()=~|\^-@[;:],./\`{+*}<>?_
+00008	
+00009	// 01_Control Information
+00010	
+00011	// 01_Control Information
+00012	CTRL_UD_OK_Back
+00013	^mUpDown;:選択 ^mOK;:決定 ^mNG;:戻る
+00014	
+00015	^mUpDown;:Select ^mOK;:Confirm ^mNG;:Return
+00016	CTRL_UD_LR_Back
+00017	^mUpDown;:選択 ^mLeftRight;:変更 ^mNG;:戻る
+00018	
+00019	^mUpDown;:Select ^mLeftRight;:Choose ^mNG;:Return
+00020	
+00021	// Warning Word
+00022	
+00023	// Warning Word
+00024	Warning_Game_Title
+00025	ご注意
+00026	Warning_Game_First0
+00027	ゲームソフトを権利者の許可なく複製・配布したり、
+00028	Warning_Game_First1
+00029	インターネットなどを通じて配信・配布・アップロードする事や
+00030	Warning_Game_First2
+00031	違法なものと知ったうえで、ダウンロードする事も法律で禁止されています。
+00032	
+00033	// BGM Info Word
+00034	
+00035	// BGM Info Word
+00036	BGMINFO_bgm_000
+00037	01.メインテーマ
+00038	BGMINFO_bgm_001
+00039	02.オープニングテーマ
+00040	BGMINFO_bgm_002
+00041	03.はじまり
+00042	BGMINFO_bgm_003
+00043	04.日常１
+00044	BGMINFO_bgm_004
+00045	05.日常２
+00046	BGMINFO_bgm_005
+00047	06.日常３
+00048	BGMINFO_bgm_006
+00049	07.日常４
+00050	BGMINFO_bgm_007
+00051	08.日常５
+00052	BGMINFO_bgm_008
+00053	09.世界１
+00054	BGMINFO_bgm_009
+00055	10.世界２
+00056	BGMINFO_bgm_010
+00057	11.久遠院
+00058	BGMINFO_bgm_011
+00059	12.孤児院
+00060	BGMINFO_bgm_012
+00061	13.研究所
+00062	BGMINFO_bgm_013
+00063	14.カフェ
+00064	BGMINFO_bgm_014
+00065	15.夜１
+00066	BGMINFO_bgm_015
+00067	16.夜２
+00068	BGMINFO_bgm_016
+00069	17.元気
+00070	BGMINFO_bgm_017
+00071	18.愉快
+00072	BGMINFO_bgm_018
+00073	19.告白
+00074	BGMINFO_bgm_019
+00075	20.戦闘曲４
+00076	BGMINFO_bgm_020
+00077	21.ヤンキー
+00078	BGMINFO_bgm_022
+00079	22.覚醒
+00080	BGMINFO_bgm_023
+00081	23.絆
+00082	BGMINFO_bgm_024
+00083	24.喪失
+00084	BGMINFO_bgm_025
+00085	25.不安
+00086	BGMINFO_bgm_026
+00087	26.一触即発
+00088	BGMINFO_bgm_027
+00089	27.陰謀
+00090	BGMINFO_bgm_028
+00091	28.絶体絶命
+00092	BGMINFO_bgm_029
+00093	29.邪悪
+00094	BGMINFO_bgm_030
+00095	30.戦闘曲
+00096	BGMINFO_bgm_031
+00097	31.戦闘曲２
+00098	BGMINFO_bgm_032
+00099	32.戦闘曲３
+00100	BGMINFO_bgm_033
+00101	33.最終決戦
+00102	BGMINFO_bgm_034
+00103	34.勝利
+00104	BGMINFO_bgm_035
+00105	35.真実
+00106	BGMINFO_bgm_036
+00107	36.崩壊
+00108	BGMINFO_bgm_037
+00109	37.ED
+00110	BGMINFO_bgm_038
+00111	38.さつきのピアノ
+00112	BGMINFO_bgm_039
+00113	39.Battlefield of the dusk
+00114	BGMINFO_bgm_040
+00115	40.そして月は輝く（violin ver.）
+00116	BGMINFO_vocal_000
+00117	41.そして月は輝く
+00118	BGMINFO_vocal_001
+00119	42.The Moon -lucent lune-
+00120	BGMINFO_vocal_002
+00121	43.心は時空を超えて -GETSUEI MIX-
+00122	BGMINFO_vocal_003
+00123	44.The Moon -lucent rue-
+00124	
+00125	// Ending Name Word
+00126	
+00127	// Ending Name Word
+00128	Ending_Name_ER
+00129	EPISODE:EIRI
+00130	Ending_Name_TG
+00131	EPISODE:TAIGA
+00132	Ending_Name_YK
+00133	EPISODE:YUUKI
+00134	Ending_Name_RR
+00135	EPISODE:RURU
+00136	Ending_Name_ST
+00137	EPISODE:SATSUKI
+00138	Ending_Name_RT
+00139	EPISODE:RITSU
+00140	Ending_Name_KY
+00141	EPISODE:KYOICHIRO
+00142	Ending_Name_AY
+00143	EPISODE:IZUMI
+00144	Ending_Name_C2
+00145	EPISODE:匣
+00146	Ending_Name_C3
+00147	EPISODE:抗
+00148	
+00149	// CG Ex Text Word
+00150	
+00151	// CG Ex Text Word
+00152	CGEX_cg_01011
+00153	Dummy
+00154	CGEX_cg_01021
+00155	Dummy
+00156	CGEX_cg_01031
+00157	Dummy
+00158	CGEX_cg_11011
+00159	Dummy
+00160	CGEX_cg_11021
+00161	Dummy
+00162	CGEX_cg_11031
+00163	Dummy
+00164	CGEX_cg_11041
+00165	Dummy
+00166	CGEX_cg_11051
+00167	Dummy
+00168	CGEX_cg_11061
+00169	Dummy
+00170	CGEX_cg_11081
+00171	Dummy
+00172	CGEX_cg_11091
+00173	Dummy
+00174	CGEX_cg_12011
+00175	Dummy
+00176	CGEX_cg_12021
+00177	Dummy
+00178	CGEX_cg_12031
+00179	Dummy
+00180	CGEX_cg_12041
+00181	Dummy
+00182	CGEX_cg_12051
+00183	Dummy
+00184	CGEX_cg_12061
+00185	Dummy
+00186	CGEX_cg_13011
+00187	Dummy
+00188	CGEX_cg_13021
+00189	Dummy
+00190	CGEX_cg_13031
+00191	Dummy
+00192	CGEX_cg_13041
+00193	Dummy
+00194	CGEX_cg_13051
+00195	Dummy
+00196	CGEX_cg_13061
+00197	Dummy
+00198	CGEX_cg_13071
+00199	Dummy
+00200	CGEX_cg_13081
+00201	Dummy
+00202	CGEX_cg_13091
+00203	Dummy
+00204	CGEX_cg_14011
+00205	Dummy
+00206	CGEX_cg_14021
+00207	Dummy
+00208	CGEX_cg_14031
+00209	Dummy
+00210	CGEX_cg_14041
+00211	Dummy
+00212	CGEX_cg_14051
+00213	Dummy
+00214	CGEX_cg_14061
+00215	Dummy
+00216	CGEX_cg_14071
+00217	Dummy
+00218	CGEX_cg_14081
+00219	Dummy
+00220	CGEX_cg_15011
+00221	Dummy
+00222	CGEX_cg_15021
+00223	Dummy
+00224	CGEX_cg_15031
+00225	Dummy
+00226	CGEX_cg_15041
+00227	Dummy
+00228	CGEX_cg_16011
+00229	Dummy
+00230	CGEX_cg_16021
+00231	Dummy
+00232	CGEX_cg_17021
+00233	Dummy
+00234	CGEX_cg_17031
+00235	Dummy
+00236	CGEX_cg_21011
+00237	Dummy
+00238	CGEX_cg_21021
+00239	Dummy
+00240	CGEX_cg_21031
+00241	Dummy
+00242	CGEX_cg_21041
+00243	Dummy
+00244	CGEX_cg_21051
+00245	Dummy
+00246	CGEX_cg_31011
+00247	Dummy
+00248	CGEX_cg_31021
+00249	Dummy
+00250	CGEX_cg_31031
+00251	Dummy
+00252	CGEX_cg_31041
+00253	Dummy
+00254	CGEX_cg_31051
+00255	Dummy
+00256	CGEX_cg_31061
+00257	Dummy
+00258	CGEX_cg_31071
+00259	Dummy
+00260	CGEX_cg_31081
+00261	Dummy
+00262	CGEX_cg_31091
+00263	Dummy
+00264	CGEX_cg_31101
+00265	Dummy
+00266	CGEX_cg_31111
+00267	Dummy
+00268	CGEX_cg_41011
+00269	Dummy
+00270	CGEX_cg_41021
+00271	Dummy
+00272	CGEX_cg_41031
+00273	Dummy
+00274	CGEX_cg_41051
+00275	Dummy
+00276	CGEX_cg_41061
+00277	Dummy
+00278	CGEX_cg_41071
+00279	Dummy
+00280	CGEX_cg_41081
+00281	Dummy
+00282	CGEX_cg_41091
+00283	Dummy
+00284	CGEX_cg_41101
+00285	Dummy
+00286	CGEX_cg_51021
+00287	Dummy
+00288	CGEX_cg_51031
+00289	Dummy
+00290	CGEX_cg_51041
+00291	Dummy
+00292	CGEX_cg_61021
+00293	Dummy
+00294	CGEX_cg_61031
+00295	Dummy
+00296	CGEX_cg_61041
+00297	Dummy
+00298	CGEX_cg_61051
+00299	Dummy
+00300	CGEX_cg_61061
+00301	Dummy
+00302	CGEX_cg_61071
+00303	Dummy
+00304	CGEX_cg_71011
+00305	Dummy
+00306	CGEX_cg_71021
+00307	Dummy
+00308	CGEX_cg_71031
+00309	Dummy
+00310	CGEX_cg_71041
+00311	Dummy
+00312	CGEX_cg_71051
+00313	Dummy
+00314	CGEX_cg_71061
+00315	Dummy
+00316	CGEX_cg_81011
+00317	Dummy
+00318	CGEX_cg_81021
+00319	Dummy
+00320	CGEX_cg_81031
+00321	Dummy
+00322	CGEX_cg_81041
+00323	Dummy
+00324	CGEX_cg_81051
+00325	Dummy
+00326	CGEX_cg_81061
+00327	Dummy
+00328	CGEX_cg_91011
+00329	Dummy
+00330	CGEX_cg_ex011
+00331	Dummy
+00332	CGEX_cg_ex021
+00333	Dummy
+00334	CGEX_cg_ex031
+00335	Dummy
+00336	CGEX_cg_ex061a
+00337	Dummy
+00338	CGEX_cg_ex071
+00339	Dummy
+00340	CGEX_cg_ex081
+00341	Dummy
+00342	CGEX_cg_ex091
+00343	小林智美　月英学園、ソフト発売おめでとうございます。御月大河の闇の部分と光の部分を想像しながら絵を描かせていただきました。雄大な心を表す空に舞う鳥と天使を光、魔族を闇としました。描かせていただけて、とても楽しかったです♪ありがとうございました。
+00344	CGEX_cg_ex101
+00345	ＫＥI　律かわいい！何故かツインテール描き慣れてるので描いてて楽しかったです。
+00346	CGEX_cg_ex111
+00347	岸田メル　月英学園のキャラ描いて下さい、と、お願いされたキャラが仮面の少女！という、何か他意を感じますが、自分なりに膨らませて描きました。杉田さん、大好きです。あと、(本当に)死ぬほど待たせてすみませんでした。実はこの絵北欧のホテルで缶詰して描きました。
+00348	CGEX_cg_ex121
+00349	星野リリィ　「お誘いありがとうございました！どの子を描こうかな～と思ったときにルルの存在感と髪量の多さに惹かれたのでルルを描かせていただきました。髪量の多い子は描いてて楽しいです。」
+00350	CGEX_cg_ex131
+00351	小林尽　漫画家の小林尽です。どうも描く女の子の表情がきつくなりがちです。女の子っぽい女の子より変なコのほうがかわいいです。籠手を装備してたりしたら文句ありません。籠手のままでタコ焼きを食べてもらってそれをじーっと見ていたいです。
+00352	CGEX_cg_ex141
+00353	白羽奈尾　はじめまして、白羽と申します。ゲストイラストに参加できて嬉しいです～！熊川さんに『律ちゃんを！』とリクエストを頂いたのですが最終的に全キャラ描いちゃえ！！モードになってしまいストラップ設定で全キャラを描くことになりました。描きながら「なんてことをしちゃったんだ…」と後悔もしましたが^^;少しでも喜んで頂けたら幸いです～そして、発売おめでとうございます～！
+00354	CGEX_cg_ex151
+00355	蛇足せんたろう　はじめまして、蛇足せんたろうといいます。魅力的なキャラの中からいずみを描かせていただきました！ニーソを脱がせてお預かりしたい。
+00356	CGEX_cg_ex161
+00357	竹安佐和記　この度月英学園を描かせて頂き私としてはテイストが大分違うので大丈夫かと思いましたが、問題ないとのコメントを頂きましてホッとしています。同人ゲーム派生という事で、新しい時代の扉を開く事を期待しています。
+00358	CGEX_cg_ex171
+00359	風間雷太　イラストレーターの風間雷太と申します。この度は御月英里、エイリ、久遠院朱音の３人を描かせて頂きました。最近ごっつい男やムキムキモンスターばかり描いていたので久々に可愛らしい女の子を描けて楽しかったです！３人の関係気になりますよね。私も気になります。
+00360	CGEX_cg_ex181
+00361	神城咲弥　監禁ホラーＡＤＶ「コープスパーティー」シリーズのキャラデザ・キャラグラフィックを担当しております、チームグリグリの神城咲弥と申します。大河と恭一郎、この二人はまさにツボでした。設定・ストーリー・キャラ全てが妄想をかき立てる「月英学園」はまさに最強と言っても過言ではないかと！
+00362	CGEX_cg_ex191
+00363	高屋奈月　ルルさんの腕章をつける腕が左右逆だったという事実に完成後気付いた高屋です……すみません……っ。この度は月英学園にこういった形で参加できてとても嬉しい＆楽しかったです、ありがとうございました！作品も一ゲーマーとしてぜひぜひ楽しませて頂きます～！
+00364	CGEX_cg_ex201
+00365	フクダーダ　どうもこんにちはフクダーダです！。月英学園！、英理やルル様との学園生活が楽しみです。さつき、明も良いです。あ、何気にまりあも嫌いじゃありません。律たんも捨てがたいです。でもやっぱりまずは英理を落とそうと思います。そしたら個別攻略、最終的にハーレムENDを目指します。え、違うんですか？
+00366	CGEX_cg_ex211
+00367	いとうのいぢ　少女漫画？乙女モノ？っぽいシチュエーションで描いてみました(^ω^)御月兄妹と後堂先輩描けて嬉し楽しでしたー！ありがとうございました♪
+00368	CGEX_cg_ex221
+00369	朝倉ブルー×pu2　こんにちは、朝倉ブルーと申します。今回は朝倉ということで朝倉を描かせていただきました。悲しみを背負ったキャラクターですが、同じ朝倉として、朝倉を愛していただけると幸いです。ちなみにpu2と合同で「ウルトラシッカチーフ」というサークル活動をしていたりします。
+00370	CGEX_cg_ex231
+00371	大張正己　ゲーム完成おめでとうございます！イラストは、どうしてもイメージが湧かなかったときに杉田君から直々にラフをいただき(笑)　そのラフがボリュームがあって結構大変だな～って感じだったんですが、彼の熱意が伝わってきたので「よし、絶対カッコよく再現してやろう！」と思って頑張りました。結果、ここ最近では一番お気に入りのイラストに仕上がりました。ファンの方にも喜んでいただけると幸いです。
+00372	CGEX_cg_ex241
+00373	窓から逃げる　建設現場より親愛の情をこめて
+00374	CGEX_cg_ex251
+00375	ふるかわしおり　私にとって英理は『彼女』であり【彼】である。闇に埋もれ、しかしその中で光を探す英理にひとつの希望を…そんなイメージを表現させていただきました。この度はイラストを描かせていただく機会を与えていただきとても嬉しかったです。ありがとうございました！
+00376	CGEX_cg_ex261
+00377	さらちよみ　月英学園CS化おめでとうございます　英理の儚さを出せる様に頑張りました
+00378	CGEX_cg_ex271
+00379	すめらぎ琥珀　一部キャラクター作画を担当させて頂きました、すめらぎ琥珀と申します。月英学園、楽しんで頂けましたでしょうか！少しでも作品を楽しむお手伝いが出来ましたら幸いです。好きなビキニはマイクロビキニです！宜しくお願いします！
+00380	CGEX_cg_ex281
+00381	アークシステムワークスの石渡です。後堂のキャラクターの立ち方は凄いですね。恐縮ながら、テーマ曲の方も作らせていただいたので、イラストを描く際に自分なりに人物像を掘り下げてみました。一言で総評すると「曲がらない素材」になるんですよ。でもビジュアルはもう、完全に歪んでるじゃないですか。なんかギャップが一周して正道だと思えます。この海底二億マイルの深みを持つキャラクターの、とある一面が表現できていたら幸いです。
+00382	CGEX_cg_ex291
+00383	アークシステムワークスの森です。今回、杉田君に「何を描きます？」と聞かれ、脊髄反射で「ルル様」と答えてしまいました。罵ってくださいルル様！！…というか、むしろ一緒に罵ってもらいましょう、杉田君！！
+00384	CGEX_cg_ex301
+00385	加藤勇樹　麻生さつき＆明を描かせて頂きました。さつきは目も大きくて可愛らしい顔なのにメガネで隠れてしまうのでちょっと見えすぎもせず隠れすぎもせずな感じで悩みました。
+00386	CGEX_cg_ex311
+00387	影山博美　月英学園コンシューマー版の発売おめでとうございます！双子設定が可愛くて描かせていただきました。彼には変なTシャツいっぱい着て欲しいです。
+00388	CGEX_cg_ex321
+00389	哉ヰ涼　哉ヰ『ゲスト様方からとんでもなく凄いイラストを寄稿して頂いてるみたいですね。これは原作組として迎え討たせて頂くくらいの気概で、此方も気合入れたものを描かないと!』　杉田『　……ここは英理と大河のコス交換で行きましょうか』　哉ヰ『ちょ。。。　すぅぅぎぃぃたぁくぅぅぅぅぅぅぅぅぅんん(F.O)』
+00390	CGEX_cg_ex331
+00391	樋口このみ　アークシステムワークスの樋口このみです。実は、月英学園が同人で本を出す前にお話を聞かせて頂く機会があり、その時校章のデザインをさせて頂きました。この度、月英学園が製品版として発売されましたことを誠に嬉しく思います。また、このように関わる事が出来、まるで夢のようです。本当にありがとうございました。
+00392	CGEX_cg_ex341
+00393	西又葵　こんにちは！西又葵と申します～♪この度は、月英学園のコンシューマー化！！！おめでとうございます☆同人ゲームとして発売したときにもイラストを描かせていただいたのですが、その時は大河＆英理を描いたので今回はルルの2バージョンを描いてみました☆色々な方のイラストが見られるのも楽しみにしています♪
+00394	CGEX_cg_ex400
+00395	月英学園特典ドラマCD「二人の兄」
+00396	CGEX_cg_ex401
+00397	闇の蜃気楼着信メロディ
+00398	
+00399	// StaffRoll Word
+00400	
+00401	// StaffRoll Word
+00402	StaffRoll_FINISH_j
+00403	The End
+00404	
+00405	Dummy
+00406	
+00407	// StaffRoll Word
+00408	
+00409	// StaffRoll Word
+00410	Staff_CAST_j
+00411	キャスト
+00412	Staff_Eiri_Mizuki_j
+00413	御月 英理
+00414	Staff_Eiri_Mizuki_e
+00415	Eiri Mizuki
+00416	Staff_Saori_Hayami_j
+00417	早見 沙織
+00418	Staff_Saori_Hayami_e
+00419	Saori Hayami
+00420	Staff_Kou_Toyama_j
+00421	遠山 浩
+00422	Staff_Kou_Toyama_e
+00423	Kou Toyama
+00424	Staff_Yukimasa_Hosoya_j
+00425	細谷 佳正
+00426	Staff_Yukimasa_Hosoya_e
+00427	Yukimasa Hosoya
+00428	Staff_Taiga_Mizuki_j
+00429	御月 大河
+00430	Staff_Taiga_Mizuki_e
+00431	Taiga Mizuki
+00432	Staff_Yuuichi_Nakamura_j
+00433	中村 悠一
+00434	Staff_Yuuichi_Nakamura_e
+00435	Yuuichi Nakamura
+00436	Staff_Satsuki_Asou_j
+00437	麻生 さつき
+00438	Staff_Satsuki_Asou_e
+00439	Satsuki Asou
+00440	Staff_Aoi_Yuuki_j
+00441	悠木 碧
+00442	Staff_Aoi_Yuuki_e
+00443	Aoi Yuuki
+00444	Staff_Ritsu_Shigyou_j
+00445	執行 律
+00446	Staff_Ritsu_Shigyou_e
+00447	Ritsu Shigyou
+00448	Staff_Ai_Kayano_j
+00449	茅野 愛衣
+00450	Staff_Ai_Kayano_e
+00451	Ai Kayano
+00452	Staff_Lulu_Ajiki_j
+00453	阿式 ルル
+00454	Staff_Lulu_Ajiki_e
+00455	Lulu Ajiki
+00456	Staff_Yukana_j
+00457	ゆかな
+00458	Staff_Yukana_e
+00459	Yukana
+00460	Staff_Kyouichiro_Godo_j
+00461	後堂 恭一郎
+00462	Staff_Kyouichiro_Godo_e
+00463	Kyouichiro Godo
+00464	Staff_Akira_Ishida_j
+00465	石田 彰
+00466	Staff_Akira_Ishida_e
+00467	Akira Ishida
+00468	Staff_Takeshi_Sato1_j
+00469	佐藤 健
+00470	Staff_Takeshi_Sato1_e
+00471	Takeshi Sato
+00472	Staff_Daisuke_Sakaguchi_j
+00473	阪口 大助
+00474	Staff_Daisuke_Sakaguchi_e
+00475	Daisuke Sakaguchi
+00476	Staff_Tarou_Tanaka_j
+00477	田中 太郎
+00478	Staff_Tarou_Tanaka_e
+00479	Tarou Tanaka
+00480	Staff_Hiroki_Yasumoto_j
+00481	安元 洋貴
+00482	Staff_Hiroki_Yasumoto_e
+00483	Hiroki Yasumoto
+00484	Staff_Izumi_Kaneshiro_j
+00485	兼城 いずみ
+00486	Staff_Izumi_Kaneshiro_e
+00487	Izumi Kaneshiro
+00488	Staff_Sakura_Tange_j
+00489	丹下　桜
+00490	Staff_Sakura_Tange_e
+00491	Sakura Tange
+00492	Staff_Mei_Asou_j
+00493	麻生 明
+00494	Staff_Mei_Asou_e
+00495	Mei Asou
+00496	Staff_Rina_Satou_j
+00497	佐藤 利奈
+00498	Staff_Rina_Satou_e
+00499	Rina Satou
+00500	Staff_Tsuyoshi_Futamura_j
+00501	双邑 剛
+00502	Staff_Tsuyoshi_Futamura_e
+00503	Tsuyoshi Futamura
+00504	Staff_Kazuya_Nakai_j
+00505	中井 和哉
+00506	Staff_Kazuya_Nakai_e
+00507	Kazuya Nakai
+00508	Staff_Yuuki_Mizuki_j
+00509	御月 雄喜
+00510	Staff_Yuuki_Mizuki_e
+00511	Yuuki Mizuki
+00512	Staff_Kaito_Ishikawa_j
+00513	石川 界人
+00514	Staff_Kaito_Ishikawa_e
+00515	Kaito Ishikawa
+00516	Staff_Kei_eito_j
+00517	栄斗 圭
+00518	Staff_Kei_eito_e
+00519	Kei eito
+00520	Staff_Rikako_Yamaguchi_j
+00521	山口 立花子
+00522	Staff_Rikako_Yamaguchi_e
+00523	Rikako Yamaguchi
+00524	Staff_Taka_Eito_j
+00525	栄斗 隆
+00526	Staff_Taka_Eito_e
+00527	Taka Eito
+00528	Staff_KENN_j
+00529	KENN
+00530	Staff_KENN_e
+00531	KENN
+00532	Staff_Akane_Kudoin_j
+00533	久遠院 朱音
+00534	Staff_Akane_Kudoin_e
+00535	Akane Kudoin
+00536	Staff_Houko_Kuwashima_j
+00537	桑島 法子
+00538	Staff_Houko_Kuwashima_e
+00539	Houko Kuwashima
+00540	Staff_Shitsuji_j
+00541	執事
+00542	Staff_Shitsuji_e
+00543	Shitsuji
+00544	Staff_Tomokazu_Sugita_j
+00545	杉田 智和
+00546	Staff_Tomokazu_Sugita_e
+00547	Tomokazu Sugita
+00548	Staff_Asakura_j
+00549	朝倉
+00550	Staff_Asakura_e
+00551	Asakura
+00552	Staff_Takuma_Yamamoto_j
+00553	山本 匠馬
+00554	Staff_Takuma_Yamamoto_e
+00555	Takuma Yamamoto
+00556	Staff_Maria_Segawa_j
+00557	瀬川 まりあ
+00558	Staff_Maria_Segawa_e
+00559	Maria Segawa
+00560	Staff_Miyuki_Sawasiro_j
+00561	沢城 みゆき
+00562	Staff_Miyuki_Sawasiro_e
+00563	Miyuki Sawasiro
+00564	Staff_Gai_Ichinose_j
+00565	市能瀬 涯
+00566	Staff_Gai_Ichinose_e
+00567	Gai Ichinose
+00568	Staff_Banjou_Ginga_j
+00569	銀河 万丈
+00570	Staff_Banjou_Ginga_e
+00571	Banjou Ginga
+00572	Staff_Nami_Ichinose_j
+00573	市能瀬 波
+00574	Staff_Nami_Ichinose_e
+00575	Nami Ichinose
+00576	Staff_Makiko_Nabei_j
+00577	鍋井 まき子
+00578	Staff_Makiko_Nabei_e
+00579	Makiko Nabei
+00580	Staff_Kai_Shigyo_j
+00581	執行 櫂
+00582	Staff_Kai_Shigyo_e
+00583	Kai Shigyo
+00584	Staff_Jouji_Nakata_j
+00585	中田 譲治
+00586	Staff_Jouji_Nakata_e
+00587	Jouji Nakata
+00588	Staff_Taiga_j
+00589	タイガ
+00590	Staff_Taiga_e
+00591	Taiga
+00592	Staff_Minami_Tsuda_j
+00593	津田 美波
+00594	Staff_Minami_Tsuda_e
+00595	Minami Tsuda
+00596	Staff_Kyo_j
+00597	キョウ
+00598	Staff_Kyo_e
+00599	Kyo
+00600	Staff_Maaya_Uchida_j
+00601	内田 真礼
+00602	Staff_Maaya_Uchida_e
+00603	Maaya Uchida
+00604	Staff_Yuuki_j
+00605	ユウキ
+00606	Staff_Yuuki_e
+00607	Yuuki
+00608	Staff_Natsumi_Takamori_j
+00609	高森 奈津美
+00610	Staff_Natsumi_Takamori_e
+00611	Natsumi Takamori
+00612	Staff_Grand_Mother_of_Kou_j
+00613	浩の祖母
+00614	Staff_Grand_Mother_of_Kou_e
+00615	Grand Mother of Kou
+00616	Staff_Miwa_Katoh_j
+00617	加藤 美和
+00618	Staff_Miwa_Katoh_e
+00619	Miwa Katoh
+00620	Staff_Ai_Shigyo_j
+00621	執行 愛
+00622	Staff_Ai_Shigyo_e
+00623	Ai Shigyo
+00624	Staff_Atsuko_Tanaka_j
+00625	田中 敦子
+00626	Staff_Atsuko_Tanaka_e
+00627	Atsuko Tanaka
+00628	Staff_Student_Female_j
+00629	立候補の一年女子
+00630	Staff_Student_Female_e
+00631	Student council president candidates Female
+00632	Staff_Megumi_Han_j
+00633	藩 めぐみ
+00634	Staff_Megumi_Han_e
+00635	Megumi Han
+00636	Staff_Student_Male_j
+00637	立候補の一年男子
+00638	Staff_Student_Male_e
+00639	Student council president candidates Male
+00640	Staff_Eiji_Hara_j
+00641	原 英士
+00642	Staff_Eiji_Hara_e
+00643	Eiji Hara
+00644	Staff_Student_of_Getto_j
+00645	月兎生徒１
+00646	Staff_Student_of_Getto_e
+00647	Student of Getto
+00648	Staff_Osaka_Ryota_j
+00649	逢坂 良太
+00650	Staff_Osaka_Ryota_e
+00651	Osaka Ryota
+00652	Staff_Serius_Student_j
+00653	真面目そうな男子
+00654	Staff_Serius_Student_e
+00655	Serius Student
+00656	Staff_Tomoki_Ono_j
+00657	小野 友樹
+00658	Staff_Tomoki_Ono_e
+00659	Tomoki Ono
+00660	Staff_Fat_Boys_j
+00661	太った男子生徒
+00662	Staff_Fat_Boys_e
+00663	Fat Boys
+00664	Staff_Takeshi_Usui_j
+00665	碓氷 剛史
+00666	Staff_Takeshi_Usui_e
+00667	Takeshi Usui
+00668	Staff_AGRS_j
+00669	『闇の蜃気楼』主人公
+00670	Staff_AGRS_e
+00671	AGRS
+00672	Staff_AGRSYAKU_j
+00673	アジルス
+00674	Staff_AGRSYAKU_e
+00675	AGRS
+00676	Staff_Kudouin_j
+00677	クドーイン
+00678	Staff_Kudouin_e
+00679	Kudouin
+00680	Staff_Ryota_Takeuchi_j
+00681	竹内 良太
+00682	Staff_Ryota_Takeuchi_e
+00683	Ryota Takeuchi
+00684	Staff_Sister_j
+00685	若いシスター
+00686	Staff_Sister_e
+00687	Sister
+00688	Staff_Ruriko_Aoki_j
+00689	青木 瑠璃子
+00690	Staff_Ruriko_Aoki_e
+00691	Ruriko Aoki
+00692	Staff_School_Girl_A_j
+00693	女子生徒Ａ
+00694	Staff_School_Girl_A_e
+00695	School Girl A
+00696	Staff_Shiori_Izawa_j
+00697	井澤 詩織
+00698	Staff_Shiori_Izawa_e
+00699	Shiori Izawa
+00700	Staff_School_Boy_A_j
+00701	男子生徒Ｂ
+00702	Staff_School_Boy_A_e
+00703	School Boy A
+00704	Staff_Mafia_Kajita_j
+00705	マフィア 梶田
+00706	Staff_Mafia_Kajita_e
+00707	Mafia Kajita
+00708	Staff_Yamato_Kudouin_j
+00709	久遠院 倭人
+00710	Staff_Yamato_Kudouin_e
+00711	Yamato Kudouin
+00712	Staff_Fujiya_Ichi_j
+00713	伊智 生士冶
+00714	Staff_Fujiya_Ichi_e
+00715	Fujiya Ichi
+00716	Staff_Yukie_Asou_j
+00717	麻生 幸恵
+00718	Staff_Yukie_Asou_e
+00719	Yukie Asou
+00720	Staff_Kikuko_Inoue_j
+00721	井上 喜久子
+00722	Staff_Kikuko_Inoue_e
+00723	Kikuko Inoue
+00724	Staff_Rikio_Godo_j
+00725	後堂 力夫
+00726	Staff_Rikio_Godo_e
+00727	Rikio Godo
+00728	Staff_Atsushi_Miyauchi_j
+00729	宮内 敦士
+00730	Staff_Atsushi_Miyauchi_e
+00731	Atsushi Miyauchi
+00732	Staff_Eiri_j
+00733	エイリ
+00734	Staff_Eiri_e
+00735	Eiri
+00736	Staff_Houko_Kuwashima_j
+00737	桑島 法子
+00738	Staff_Houko_Kuwashima_e
+00739	Houko Kuwashima
+00740	Staff_Taiga_j
+00741	タイガ
+00742	Staff_Taiga_e
+00743	Taiga
+00744	Staff_Minami_Tsuda_j
+00745	津田 美波
+00746	Staff_Minami_Tsuda_e
+00747	Minami Tsuda
+00748	Staff_Kyo_j
+00749	キョウ
+00750	Staff_Kyo_e
+00751	Kyo
+00752	Staff_Maaya_Uchida_j
+00753	内田 真礼
+00754	Staff_Maaya_Uchida_e
+00755	Maaya Uchida
+00756	Staff_Yuki_j
+00757	ユウキ
+00758	Staff_Yuki_e
+00759	Yuki
+00760	Staff_Natsumi_Takamori_j
+00761	高森 奈津美
+00762	Staff_Natsumi_Takamori_e
+00763	Natsumi Takamori
+00764	Staff_Mei_j
+00765	メイ
+00766	Staff_Mei_e
+00767	Mei
+00768	Staff_Rina_Sato_j
+00769	佐藤 利奈
+00770	Staff_Rina_Sato_e
+00771	Rina Sato
+00772	Staff_Satsuki_j
+00773	サツキ
+00774	Staff_Satsuki_e
+00775	Satsuki
+00776	Staff_Aoi_Yuki_j
+00777	悠木 碧
+00778	Staff_Aoi_Yuki_e
+00779	Aoi Yuki
+00780	Staff_Akane_j
+00781	アカネ
+00782	Staff_Akane_e
+00783	Akane
+00784	Staff_Aoi_Yuki_j
+00785	悠木 碧
+00786	Staff_Aoi_Yuki_e
+00787	Aoi Yuki
+00788	Staff_Tsuyoshi_j
+00789	ツヨシ
+00790	Staff_Tsuyoshi_e
+00791	Tsuyoshi
+00792	Staff_Atsuko_Tanaka_j
+00793	田中 敦子
+00794	Staff_Atsuko_Tanaka_e
+00795	Atsuko Tanaka
+00796	Staff_Ritsu_j
+00797	リツ
+00798	Staff_Ritsu_e
+00799	Ritsu
+00800	Staff_Ai_Kayano_j
+00801	茅野 愛衣
+00802	Staff_Ai_Kayano_e
+00803	Ai Kayano
+00804	Staff_Taka_j
+00805	タカ
+00806	Staff_Taka_e
+00807	Taka
+00808	Staff_Kikuko_Inoue_j
+00809	井上 喜久子
+00810	Staff_Kikuko_Inoue_e
+00811	Kikuko Inoue
+00812	Staff_Kei_j
+00813	ケイ
+00814	Staff_Kei_e
+00815	Kei
+00816	Staff_Rikako_Yamaguchi_j
+00817	山口 立花子
+00818	Staff_Rikako_Yamaguchi_e
+00819	Rikako Yamaguchi
+00820	Staff_Maria_j
+00821	マリア
+00822	Staff_Maria_e
+00823	Maria
+00824	Staff_Miyuki_Sawashiro_j
+00825	沢城 みゆき
+00826	Staff_Miyuki_Sawashiro_e
+00827	Miyuki Sawashiro
+00828	Staff_Kudoin_G_j
+00829	クドーイン
+00830	Staff_Kudoin_G_e
+00831	Kudoin
+00832	Staff_Ryota_Takeuchi_j
+00833	竹内 良太
+00834	Staff_Ryota_Takeuchi_e
+00835	Ryota Takeuchi
+00836	Staff_Support_in_black_man_j
+00837	黒服の応援
+00838	Staff_Support_in_black_man_e
+00839	Support in black man
+00840	Staff_Yuki_Ono_j
+00841	小野 友樹
+00842	Staff_Yuki_Ono_e
+00843	Yuki Ono
+00844	Staff_Black_suit_man_A_j
+00845	黒服の大人A
+00846	Staff_Black_suit_man_A_e
+00847	Black suit man A
+00848	Staff_Fujiya_Ichi_j
+00849	伊智 生士冶
+00850	Staff_Fujiya_Ichi_e
+00851	Ｆｕｊｉｙａ Ichi
+00852	Staff_Black_suit_man_B_j
+00853	黒服の大人B
+00854	Staff_Black_suit_man_B_e
+00855	Black suit man B
+00856	Staff_Hiroki_Yasumoto_j
+00857	安元 洋貴
+00858	Staff_Hiroki_Yasumoto_e
+00859	Hiroki Yasumoto
+00860	Staff_Black_suit_man_C_j
+00861	黒服の大人C
+00862	Staff_Black_suit_man_C_e
+00863	Black suit man C
+00864	Staff_Hironori_Kondou_j
+00865	近藤 浩徳
+00866	Staff_Hironori_Kondou_e
+00867	Hironori Kondou
+00868	Staff_Sister_A_j
+00869	孤児院のシスター
+00870	Staff_Sister_A_e
+00871	Sister
+00872	Staff_Ruriko_Aoki_j
+00873	青木 瑠璃子
+00874	Staff_Ruriko_Aoki_e
+00875	Ruriko Aoki
+00876	Staff_Adult_Man_A_j
+00877	大人の男A
+00878	Staff_Adult_Man_A_e
+00879	Adult Man A
+00880	Staff_Atsushi_Miyauchi_j
+00881	宮内 敦士
+00882	Staff_Atsushi_Miyauchi_e
+00883	Ａｔｓｕｓｈｉ Miyauchi
+00884	Staff_Adult_Man_B_j
+00885	大人の男B
+00886	Staff_Adult_Man_B_e
+00887	Adult Man B
+00888	Staff_Subaru_Kimura_j
+00889	木村 昴
+00890	Staff_Subaru_Kimura_e
+00891	Subaru Kimura
+00892	Staff_Old_Father_j
+00893	老神父
+00894	Staff_Old_Father_e
+00895	Old Father
+00896	Staff_Daisuke_Egawa_j
+00897	江川 大輔
+00898	Staff_Daisuke_Egawa_e
+00899	Daisuke Egawa
+00900	Staff_Support_group_boyB_j
+00901	後援会男B
+00902	Staff_Support_group_boyB_e
+00903	Support group boy
+00904	Staff_Ryota_Iwasaki_j
+00905	岩崎 諒太
+00906	Staff_Ryota_Iwasaki_e
+00907	Ryota Iwasaki
+00908	Staff_Schoolgirl_A_j
+00909	女子生徒Ａ
+00910	Staff_Schoolgirl_A_e
+00911	Schoolgirl A
+00912	Staff_Misa_Katoh_j
+00913	加藤 美佐
+00914	Staff_Misa_Katoh_e
+00915	Misa Katoh
+00916	Staff_Schoolgirl_B_j
+00917	女子生徒B
+00918	Staff_Schoolgirl_B_e
+00919	Schoolgirl B
+00920	Staff_Ruriko_Aoki_j
+00921	青木 瑠璃子
+00922	Staff_Ruriko_Aoki_e
+00923	Ruriko Aoki
+00924	Staff_Schoolgirl_C_j
+00925	女子生徒C
+00926	Staff_Schoolgirl_C_e
+00927	Schoolgirl C
+00928	Staff_Maaya_Uchida_j
+00929	内田 真礼
+00930	Staff_Maaya_Uchida_e
+00931	Maaya Uchida
+00932	Staff_Schoolboy_j
+00933	男子生徒
+00934	Staff_Schoolboy_e
+00935	Schoolboy
+00936	Staff_Mafia_Kajita_j
+00937	マフィア梶田
+00938	Staff_Mafia_Kajita_e
+00939	Mafia Kajita
+00940	Staff_Schoolboy_A_j
+00941	男子生徒 A
+00942	Staff_Schoolboy_A_e
+00943	Schoolboy A
+00944	Staff_Kaito_Ishikawa_j
+00945	石川界人
+00946	Staff_Kaito_Ishikawa_e
+00947	Kaito Ishikawa
+00948	Staff_Schoolboy_B_j
+00949	男子生徒 B
+00950	Staff_Schoolboy_B_e
+00951	Schoolboy B
+00952	Staff_Daisuke_Egawa_j
+00953	江川 大輔
+00954	Staff_Daisuke_Egawa_e
+00955	Daisuke Egawa
+00956	Staff_Bad_boy_A_j
+00957	不良Ａ
+00958	Staff_Bad_boy_A_e
+00959	Bad boy A
+00960	Staff_Fujiya_Ichi_j
+00961	伊智 生士冶
+00962	Staff_Fujiya_Ichi_e
+00963	Ｆｕｊｉｙａ Ichi
+00964	Staff_Bad_boy_B_j
+00965	不良B
+00966	Staff_Bad_boy_B_e
+00967	Bad boy B
+00968	Staff_Ryota_Takeuchi_j
+00969	竹内 良太
+00970	Staff_Ryota_Takeuchi_e
+00971	Ryota Takeuchi
+00972	Staff_Bad_boy_C_j
+00973	不良C
+00974	Staff_Bad_boy_C_e
+00975	Bad boy C
+00976	Staff_Yuki_Ono_j
+00977	小野 友樹
+00978	Staff_Yuki_Ono_e
+00979	Yuki Ono
+00980	Staff_Bad_boy_D_j
+00981	不良D
+00982	Staff_Bad_boy_D_e
+00983	Bad boy D
+00984	Staff_Atsushi_Miyauchi_j
+00985	宮内 敦士
+00986	Staff_Atsushi_Miyauchi_e
+00987	Ａｔｓｕｓｈｉ Miyauchi
+00988	Staff_Disciplinarian_A_j
+00989	風紀委員Ａ
+00990	Staff_Disciplinarian_A_e
+00991	Disciplinarian A
+00992	Staff_Subaru_Kimura_j
+00993	木村 昴
+00994	Staff_Subaru_Kimura_e
+00995	Subaru Kimura
+00996	Staff_Disciplinarian_B_j
+00997	風紀委員B
+00998	Staff_Disciplinarian_B_e
+00999	Disciplinarian B
+01000	Staff_Hironori_Kondou_j
+01001	近藤 浩徳
+01002	Staff_Hironori_Kondou_e
+01003	Hironori Kondou
+01004	Staff_Father_of_Mizuki_j
+01005	御月の父
+01006	Staff_Father_of_Mizuki_e
+01007	Father of Mizuki
+01008	Staff_Daisuke_Egawa_j
+01009	江川 大輔
+01010	Staff_Daisuke_Egawa_e
+01011	Daisuke Egawa
+01012	Staff_Grand_father_of_Kou_j
+01013	浩の祖父
+01014	Staff_Grand_father_of_Kou_e
+01015	Grand father of Kou
+01016	Staff_Atsushi_Miyauchi_j
+01017	宮内 敦士
+01018	Staff_Atsushi_Miyauchi_e
+01019	Ａｔｓｕｓｈｉ Miyauchi
+01020	Staff_Grand_mother_of_Kou_j
+01021	浩の祖母
+01022	Staff_Grand_mother_of_Kou_e
+01023	Grand mother of Kou
+01024	Staff_Misa_Katoh_j
+01025	加藤 美佐
+01026	Staff_Misa_Katoh_e
+01027	Misa Katoh
+01028	Staff_Student_council_president_candidates_Female_j
+01029	立候補の一年女子
+01030	Staff_Student_council_president_candidates_Female_e
+01031	Student council president candidates Female
+01032	Staff_Megumi_Han_j
+01033	潘 めぐみ
+01034	Staff_Megumi_Han_e
+01035	Megumi Han
+01036	Staff_Student_council_president_candidates_Female_B_j
+01037	立候補の一年女子 B
+01038	Staff_Student_council_president_candidates_Female_B_e
+01039	Student council president candidates Female B
+01040	Staff_Natsumi_Takamori_j
+01041	高森 奈津美
+01042	Staff_Natsumi_Takamori_e
+01043	Natsumi Takamori
+01044	Staff_Student_council_president_candidates_Male_j
+01045	立候補の一年男子
+01046	Staff_Student_council_president_candidates_Male_e
+01047	Student council president candidates Male
+01048	Staff_Ryota_Iwasaki_j
+01049	岩崎 諒太
+01050	Staff_Ryota_Iwasaki_e
+01051	Ryota Iwasaki
+01052	Staff_Support_group_woman_j
+01053	後援会女子
+01054	Staff_Support_group_woman_e
+01055	Support group woman
+01056	Staff_Maaya_Uchida_j
+01057	内田 真礼
+01058	Staff_Maaya_Uchida_e
+01059	Maaya Uchida
+01060	Staff_Man_support_manA_j
+01061	後援会男A
+01062	Staff_Man_support_manA_e
+01063	Man support man
+01064	Staff_Subaru_Kimura_j
+01065	木村 昴
+01066	Staff_Subaru_Kimura_e
+01067	Subaru Kimura
+01068	Staff_Classmate_girls_j
+01069	クラスメイト女子
+01070	Staff_Classmate_girls_e
+01071	Classmate girls
+01072	Staff_Ruriko_Aoki_j
+01073	青木 瑠璃子
+01074	Staff_Ruriko_Aoki_e
+01075	Ruriko Aoki
+01076	Staff_Classmate_boyA_j
+01077	クラスメイト男子A
+01078	Staff_Classmate_boyA_e
+01079	Classmate boy
+01080	Staff_Hironori_Kondou_j
+01081	近藤 浩徳
+01082	Staff_Hironori_Kondou_e
+01083	Hironori Kondou
+01084	Staff_Black_clothes_man_of_Kudoin_A_j
+01085	久遠院家の黒服A
+01086	Staff_Black_clothes_man_of_Kudoin_A_e
+01087	Black clothes man of Kudoin A
+01088	Staff_Yuki_Ono_j
+01089	小野 友樹
+01090	Staff_Yuki_Ono_e
+01091	Yuki Ono
+01092	Staff_student_girl_j
+01093	女性生徒
+01094	Staff_student_girl_e
+01095	student girl
+01096	Staff_Minami_Tsuda_j
+01097	津田 美波
+01098	Staff_Minami_Tsuda_e
+01099	Minami Tsuda
+01100	Staff_classmate's_boyB_j
+01101	クラスメイト男子B
+01102	Staff_classmate's_boyB_e
+01103	classmate's boy 
+01104	Staff_Hideshi_Hara_j
+01105	原 英士
+01106	Staff_Hideshi_Hara_e
+01107	Hideshi Hara
+01108	Staff_Mathematics_teacher_j
+01109	数学の先生
+01110	Staff_Mathematics_teacher_e
+01111	Mathematics teacher
+01112	Staff_Ryota_Takeuchi_j
+01113	竹内 良太
+01114	Staff_Ryota_Takeuchi_e
+01115	Ryota Takeuchi
+01116	Staff_Mother_of_Kou_j
+01117	浩の母
+01118	Staff_Mother_of_Kou_e
+01119	Mother of Kou
+01120	Staff_Makiko_Nabei_j
+01121	鍋井 まき子
+01122	Staff_Makiko_Nabei_e
+01123	Makiko Nabei
+01124	Staff_Schoolgirl_A_j
+01125	女子生徒 A
+01126	Staff_Schoolgirl_A_e
+01127	Schoolgirl A
+01128	Staff_Minami_Tsuda_j
+01129	津田 美波
+01130	Staff_Minami_Tsuda_e
+01131	Minami Tsuda
+01132	Staff_Schoolgirl_C_j
+01133	女子生徒 C
+01134	Staff_Schoolgirl_C_e
+01135	Schoolgirl C
+01136	Staff_Natsumi_Takamori_j
+01137	高森 奈津美
+01138	Staff_Natsumi_Takamori_e
+01139	Natsumi Takamori
+01140	Staff_Woman_cafeteria_j
+01141	食堂のおばちゃん
+01142	Staff_Woman_cafeteria_e
+01143	Woman cafeteria
+01144	Staff_Makiko_Nabei_j
+01145	鍋井 まき子
+01146	Staff_Makiko_Nabei_e
+01147	Makiko Nabei
+01148	Staff_Black_clothes_man_B_j
+01149	黒服の男B
+01150	Staff_Black_clothes_man_B_e
+01151	Black clothes man B
+01152	Staff_Hironori_Kondou_j
+01153	近藤 浩徳
+01154	Staff_Hironori_Kondou_e
+01155	Hironori Kondou
+01156	Staff_Father_of_eito_j
+01157	栄斗の父
+01158	Staff_Father_of_eito_e
+01159	Father of eito
+01160	Staff_Ryota_Takeuchi_j
+01161	竹内 良太
+01162	Staff_Ryota_Takeuchi_e
+01163	Ryota Takeuchi
+01164	Staff_Guards_watchdog_take_j
+01165	番犬連れの警備員
+01166	Staff_Guards_watchdog_take_e
+01167	Guards watchdog take
+01168	Staff_Hironori_Kondou_j
+01169	近藤 浩徳
+01170	Staff_Hironori_Kondou_e
+01171	Hironori Kondou
+01172	Staff_Guards_the_gate_j
+01173	門の警備員
+01174	Staff_Guards_the_gate_e
+01175	Guards the gate
+01176	Staff_Yuki_Ono_j
+01177	小野 友樹
+01178	Staff_Yuki_Ono_e
+01179	Yuki Ono
+01180	Staff_Black_clothes_kudoin_j
+01181	久遠院家の黒服
+01182	Staff_Black_clothes_kudoin_e
+01183	Black clothes kudoin
+01184	Staff_Daisuke_Egawa_j
+01185	江川 大輔
+01186	Staff_Daisuke_Egawa_e
+01187	Daisuke Egawa
+01188	Staff_Male_student_cafeteria_j
+01189	食堂の男子生徒
+01190	Staff_Male_student_cafeteria_e
+01191	Male student cafeteria
+01192	Staff_Daisuke_Egawa_j
+01193	江川 大輔
+01194	Staff_Daisuke_Egawa_e
+01195	Daisuke Egawa
+01196	Staff_Student_of_Getto_A_j
+01197	月兎生徒 A
+01198	Staff_Student_of_Getto_A_e
+01199	Student of Getto A
+01200	Staff_Subaru_Kimura_j
+01201	木村 昴
+01202	Staff_Subaru_Kimura_e
+01203	Subaru Kimura
+01204	Staff_Student_of_Getto_B_j
+01205	月兎生徒 B
+01206	Staff_Student_of_Getto_B_e
+01207	Student of Getto B
+01208	Staff_Natsumi_Takamori_j
+01209	高森 奈津美
+01210	Staff_Natsumi_Takamori_e
+01211	Natsumi Takamori
+01212	Staff_Student_of_Getto_C_j
+01213	月兎生徒 C
+01214	Staff_Student_of_Getto_C_e
+01215	Student of Getto C
+01216	Staff_Hironori_Kondou_j
+01217	近藤 浩徳
+01218	Staff_Hironori_Kondou_e
+01219	Hironori Kondou
+01220	Staff_Student_of_Getto_E_j
+01221	月兎生徒 E
+01222	Staff_Student_of_Getto_E_e
+01223	Student of Getto E
+01224	Staff_Daisuke_Egawa_j
+01225	江川 大輔
+01226	Staff_Daisuke_Egawa_e
+01227	Daisuke Egawa
+01228	Staff_Athletic_club_boy_j
+01229	運動部 男子
+01230	Staff_Athletic_club_boy_e
+01231	Athletic club boy
+01232	Staff_Yuki_Ono_j
+01233	小野 友樹
+01234	Staff_Yuki_Ono_e
+01235	Yuki Ono
+01236	Staff_Fat_Boys_j
+01237	太った男子生徒
+01238	Staff_Fat_Boys_e
+01239	Fat Boys
+01240	Staff_Takeshi_Usui_j
+01241	碓氷 剛史
+01242	Staff_Takeshi_Usui_e
+01243	Takeshi Usui
+01244	Staff_classmate's_boy_j
+01245	クラスメイト男子
+01246	Staff_classmate's_boy_e
+01247	classmate's boy 
+01248	Staff_Student_of_Getto_j
+01249	月兎生徒
+01250	Staff_Support_group_boy_j
+01251	後援会男子
+01252	Staff_Support_group_boy_e
+01253	Support group boy
+01254	Staff_Disciplinarian_j
+01255	風紀委員
+01256	Staff_GirlsfreshmanA_j
+01257	一年生の女子A
+01258	Staff_classmate_j
+01259	クラスメイト
+01260	Staff_Kudoin_j
+01261	久遠院の使い
+01262	Staff_STAFF_j
+01263	スタッフ
+01264	Staff_SCENARIO_j
+01265	SCENARIO
+01266	Staff_SCENARIO_KATA_j
+01267	シナリオ
+01268	Staff_Akihito_Kumagawa1_j
+01269	熊川 秋人
+01270	Staff_Akihito_Kumagawa1_e
+01271	Akihito Kumagawa
+01272	Staff_Negishi_Kazuya_j
+01273	根岸 和哉
+01274	Staff_KIKAKUYA_j
+01275	企画屋
+01276	Staff_CHARACTER_ILLUSTLATOR_j
+01277	CHARACTER ILLUSTLATOR
+01278	Staff_IRAST_j
+01279	イラスト
+01280	Staff_Sumeragikohaku_j
+01281	すめらぎ琥珀
+01282	Staff_Sumeragikohaku_e
+01283	Sumeragikohaku
+01284	Staff_Yomi_Sarachi1_j
+01285	さらち よみ
+01286	Staff_Yomi_Sarachi1_e
+01287	Yomi Sarachi
+01288	Staff_Ryo_Kanai1_j
+01289	哉ヰ 涼
+01290	Staff_Ryo_Kanai1_e
+01291	Ryo Kanai
+01292	Staff_MISIC_ALLCOMPOSITION_j
+01293	MUSIC ALL COMPOSITION
+01294	Staff_MISIC_ALLCOMPOSITION_KATA_j
+01295	音楽
+01296	Staff_Kenji_Ito_j
+01297	伊藤 賢治
+01298	Staff_Kenji_Ito_e
+01299	Kenji Ito
+01300	Staff_ARRANGEＲ_j
+01301	ARRANGEＲ
+01302	Staff_ARRANGER_KATA_j
+01303	編曲
+01304	Staff_Tsutomu_Narita_j
+01305	成田 勤
+01306	Staff_Tsutomu_Narita_e
+01307	Tsutomu Narita
+01308	Staff_Manipulator_j
+01309	Manipulator
+01310	Staff_Manipulator_KATA_j
+01311	マニピュレータ
+01312	Staff_Takafumi_Wada_j
+01313	和田 貴史
+01314	Staff_Takafumi_Wada_e
+01315	Takafumi Wada
+01316	Staff_Manipulator_j
+01317	Manipulator
+01318	Staff_Manipulator_KATA_j
+01319	マニピュレータ
+01320	Staff_Masayuki_Fukutomi_j
+01321	福富 雅之
+01322	Staff_Masayuki_Fukutomi_e
+01323	Masayuki Fukutomi
+01324	Staff_Violin_j
+01325	Violin
+01326	Staff_Violin_KATA_j
+01327	バイオリン
+01328	Staff_Aya_Yoda_j
+01329	依田 彩
+01330	Staff_Aya_Yoda_e
+01331	Aya Yoda
+01332	Staff_ARRANGEＲ_j
+01333	Guitar
+01334	Staff_HENKYOKU_j
+01335	ギター
+01336	Staff_Minoru_Yoshida_j
+01337	吉田 穣
+01338	Staff_Minoru_Yoshida_e
+01339	Minoru Yoshida
+01340	Staff_Opening_j
+01341	Opening
+01342	Staff_Opening_KATA_j
+01343	オープニング映像
+01344	Staff_Cao_j
+01345	Cao. （*PetitBrain）
+01346	Staff_Cao_e
+01347	Cao. （*PetitBrain）
+01348	Staff_DIRECTOR_j
+01349	DIRECTOR
+01350	Staff_DIRECTOR_KATA_j
+01351	ディレクター
+01352	Staff_ARC_SYSTEM_WORKS_j
+01353	ARC SYSTEM WORKS
+01354	Staff_IVY-ARTS_j
+01355	IVY-ARTS
+01356	Staff_Kazunori_Taguchi_j
+01357	田口 和憲
+01358	Staff_Kazunori_Taguchi_e
+01359	Kazunori Taguchi
+01360	Staff_Takashi_Tanaka_j
+01361	田中 貴士
+01362	Staff_Takashi_Tanaka_e
+01363	Takashi Tanaka
+01364	Staff_Akihito_Kumagawa2_j
+01365	熊川 秋人
+01366	Staff_Akihito_Kumagawa2_e
+01367	Akihito Kumagawa
+01368	Staff_Koichi_Watanabe_j
+01369	渡邉 孝一
+01370	Staff_Koichi_Watanabe_e
+01371	Koichi Watanabe
+01372	Staff_Gen_Murayama1_j
+01373	村山 玄
+01374	Staff_Gen_Murayama1_e
+01375	Gen Murayama
+01376	Staff_PLANNER_j
+01377	PLANNER
+01378	Staff_PLANNER_KATA_j
+01379	プランナー
+01380	Staff_Gen_Murayama2_j
+01381	村山 玄
+01382	Staff_Gen_Murayama2_e
+01383	Gen Murayama
+01384	Staff_Tadaaki_Nakano_j
+01385	中野 忠彰
+01386	Staff_Tadaaki_Nakano_e
+01387	Tadaaki Nakano
+01388	Staff_PROGRAMMER_j
+01389	PROGRAMMER
+01390	Staff_PROGRAMMER_KATA_j
+01391	プログラマー
+01392	Staff_Hiroki_Kazuhito_j
+01393	和仁 大樹
+01394	Staff_Hiroki_Kazuhito_e
+01395	Hiroki Kazuhito
+01396	Staff_Tatsunori_Ishikawa_j
+01397	石川 辰則
+01398	Staff_Tatsunori_Ishikawa_e
+01399	Tatsunori Ishikawa
+01400	Staff_Kohei_Iwata_j
+01401	岩田 光平
+01402	Staff_Kohei_Iwata_e
+01403	Kohei Iwata
+01404	Staff_Manabu_Kobayashi_j
+01405	小林 学
+01406	Staff_Manabu_Kobayashi_e
+01407	Manabu Kobayashi
+01408	Staff_Satoshi_Takeda_j
+01409	竹田 聡志
+01410	Staff_Satoshi_Takeda_e
+01411	Satoshi Takeda
+01412	Staff_SCRIPT_DIRECOTR_j
+01413	SCRIPT DIRECOTR
+01414	Staff_SCRIPT_DIRECOTR_KATA_j
+01415	演出
+01416	Staff_Akihito_Kumagawa_j
+01417	熊川 秋人
+01418	Staff_Akihito_Kumagawa_e
+01419	Akihito Kumagawa
+01420	Staff_Kazunori_Taguchi_j
+01421	田口 和憲
+01422	Staff_Kazunori_Taguchi_e
+01423	Kazunori Taguchi
+01424	Staff_Akihito_Kumagawa_j
+01425	熊川 秋人
+01426	Staff_Akihito_Kumagawa_e
+01427	Akihito Kumagawa
+01428	Staff_STORY_SCRIPTER_j
+01429	STORY SCRIPTER
+01430	Staff_STORY_SCRIPTER_KATA_j
+01431	ストーリースクリプト
+01432	Staff_Gen_Murayama_j
+01433	村山 玄
+01434	Staff_Gen_Murayama_e
+01435	Gen Murayama
+01436	Staff_Takeshi_Yamamoto_j
+01437	山本 武志
+01438	Staff_Takeshi_Yamamoto_e
+01439	Takeshi Yamamoto
+01440	Staff_Chiho_Fuchigami_j
+01441	渕上 ちほ
+01442	Staff_Chiho_Fuchigami_e
+01443	Chiho Fuchigami
+01444	Staff_Yuta_Sato_j
+01445	佐藤 裕太
+01446	Staff_Yuta_Sato_e
+01447	Yuta Sato
+01448	Staff_Azusa_Suzuki_j
+01449	鈴木 あずさ
+01450	Staff_Azusa_Suzuki_e
+01451	Azusa Suzuki
+01452	Staff_Gen_Shiomi_j
+01453	塩見 元
+01454	Staff_Gen_Shiomi_e
+01455	Gen Shiomi
+01456	Staff_Masumi_Ishida_j
+01457	石田 麻澄
+01458	Staff_Masumi_Ishida_e
+01459	Masumi Ishida
+01460	Staff_Yuzuru_Kato_j
+01461	加藤 譲
+01462	Staff_Yuzuru_Kato_e
+01463	Yuzuru Kato
+01464	Staff_Soma_Shun_j
+01465	相馬 峻
+01466	Staff_Soma_Shun_e
+01467	Soma Shun
+01468	Staff_Akihito_Kumagawa3_j
+01469	熊川 秋人
+01470	Staff_EFFECT_DESIGN_j
+01471	EFFECT DESIGN
+01472	Staff_EFFECT_DESIGN_KATA_j
+01473	エフェクトデザイン
+01474	Staff_DIDIT_KINO_j
+01475	有限会社デジキーノ
+01476	Staff_Ozaki_Kenta_j
+01477	尾崎 健太
+01478	Staff_Ozaki_Kenta_e
+01479	Ozaki Kenta
+01480	Staff_ARC_SYSTEM_WORKS_j
+01481	ARC SYSTEM WORKS
+01482	Staff_Hiroaki_Masuzawa_j
+01483	増澤 寛晃
+01484	Staff_Hiroaki_Masuzawa_e
+01485	Hiroaki Masuzawa
+01486	Staff_UI_j
+01487	UIデザイン
+01488	Staff_Seiichiro_Ishiguro_j
+01489	石黒 誠一郎
+01490	Staff_Seiichiro_Ishiguro_e
+01491	Seiichiro Ishiguro
+01492	Staff_BACKGROUND_ART_DIRECTOR_j
+01493	BACKGROUND ART DIRECTOR
+01494	Staff_BACKGROUND_ART_DIRECTOR_KATA_j
+01495	背景美術監督
+01496	Staff_STEREOTYPE_smartile_Inc_j
+01497	株式会社ステロタイプ スマーチル
+01498	Staff_STEREOTYPE_smartile_Inc_e
+01499	STEREOTYPE smartile Inc.
+01500	Staff_Takeshi_Sato_j
+01501	佐藤 豪志
+01502	Staff_Takeshi_Sato_e
+01503	Takeshi Sato
+01504	Staff_EMBLEM_DESIGN_j
+01505	EMBLEM DESIGN
+01506	Staff_EMBLEM_DESIGN_KATA_j
+01507	紋章デザイン
+01508	Staff_Konomi_Higuchi1_j
+01509	樋口 このみ
+01510	Staff_Konomi_Higuchi1_e
+01511	Konomi Higuchi
+01512	Staff_ARTIFICIAL_COLORING_j
+01513	ARTIFICIAL COLORING
+01514	Staff_ARTIFICIAL_COLORING_KATA_j
+01515	線画/彩色
+01516	Staff_Alt-works_j
+01517	株式会社アルトワークス
+01518	Staff_Alt-works_e
+01519	Al't-works
+01520	Staff_Masahiko_Endo_j
+01521	遠藤 正彦
+01522	Staff_Masahiko_Endo_e
+01523	Masahiko Endo 
+01524	Staff_Kouichi_Ookubo_j
+01525	大久保 幸一
+01526	Staff_Kouichi_Ookubo_e
+01527	Kouichi Ookubo
+01528	Staff_Kazuma_Okazaki_j
+01529	岡崎 一摩
+01530	Staff_Kazuma_Okazaki_e
+01531	Kazuma Okazaki 
+01532	Staff_Kenta_Sutoh_j
+01533	須藤 健太
+01534	Staff_Kenta_Sutoh_e
+01535	Kenta Sutoh
+01536	Staff_Takuji_Ooyoshi_j
+01537	大吉 卓治
+01538	Staff_Takuji_Ooyoshi_e
+01539	Takuji Ooyoshi 
+01540	Staff_Miyuki_Nakagawa_j
+01541	中川 美由貴
+01542	Staff_Miyuki_Nakagawa_e
+01543	Miyuki Nakagawa
+01544	Staff_Yuki_Takahashi_j
+01545	髙橋 由貴
+01546	Staff_Yuki_Takahashi_e
+01547	Yuki Takahashi
+01548	Staff_Taro_Yamada_j
+01549	山田 太郎
+01550	Staff_Taro_Yamada_e
+01551	Taro Yamada
+01552	Staff_Satoshi_Abe_j
+01553	阿部 智
+01554	Staff_Satoshi_Abe_e
+01555	Satoshi Abe
+01556	Staff_Yuri_Kimura_j
+01557	木村 友里
+01558	Staff_Yuri_Kimura_e
+01559	Yuri Kimura
+01560	Staff_Toshikatsu_Sakiya_j
+01561	先矢 聡克
+01562	Staff_Toshikatsu_Sakiya_e
+01563	Toshikatsu Sakiya
+01564	Staff_Naoko_Oba_j
+01565	大庭 尚子
+01566	Staff_Naoko_Oba_e
+01567	Naoko Oba
+01568	Staff_Ayako_Hatano_j
+01569	波多野 綾子
+01570	Staff_Ayako_Hatano_e
+01571	Ayako Hatano
+01572	Staff_Zodiac_j
+01573	株式会社北極星 Team Zodiac
+01574	Staff_Zodiac_e
+01575	Zodiac
+01576	Staff_yuzu_rugi_j
+01577	柚 るぎ
+01578	Staff_yuzu_rugi_e
+01579	yuzu rugi
+01580	Staff_Pisces_j
+01581	Pisces
+01582	Staff_Pisces_e
+01583	Pisces
+01584	Staff_G-wave_j
+01585	ジーウェーブ
+01586	Staff_G-wave_e
+01587	G-wave
+01588	Staff_RaffaelloT_j
+01589	ラファエロ・T
+01590	Staff_RaffaelloT_e
+01591	Raffaello・T
+01592	Staff_Omiya_hyappo_j
+01593	大宮ひゃっぽ
+01594	Staff_Omiya_hyappo_e
+01595	Omiya hyappo
+01596	Staff_Kawagoe_tomomasa_j
+01597	川越 智正
+01598	Staff_Kawagoe_tomomasa_e
+01599	Kawagoe tomomasa
+01600	Staff_Okawa_masayuki_j
+01601	大川 正行
+01602	Staff_Okawa_masayuki_e
+01603	Okawa masayuki
+01604	Staff_eko_j
+01605	eko
+01606	Staff_eko_e
+01607	eko
+01608	Staff_Katase_ayana_j
+01609	片瀬 あやな
+01610	Staff_Katase_ayana_e
+01611	Katase ayana
+01612	Staff_Aono_ribbon_j
+01613	青野 りぼん
+01614	Staff_Aono_ribbon_e
+01615	Aono ribbon
+01616	Staff_North_age_j
+01617	ノースエイジ
+01618	Staff_North_age_e
+01619	North age
+01620	Staff_TAKAYUKI_j
+01621	TAKAYUKI
+01622	Staff_TAKAYUKI_e
+01623	TAKAYUKI
+01624	Staff_norainu_j
+01625	のら犬
+01626	Staff_norainu_e
+01627	norainu
+01628	Staff_himemiya_niina_j
+01629	ひめみやにいな
+01630	Staff_himemiya_niina_e
+01631	himemiya niina
+01632	Staff_Liya_j
+01633	Liya
+01634	Staff_Liya_e
+01635	Liya
+01636	Staff_COLORING_j
+01637	COLORING
+01638	Staff_COLORING_KATA_j
+01639	彩色
+01640	Staff_akiyoshi_j
+01641	秋芳
+01642	Staff_akiyoshi_e
+01643	akiyoshi
+01644	Staff_BG_LAYOUT_j
+01645	BG LAYOUT
+01646	Staff_BG_LAYOUT_KATA_j
+01647	背景レイアウト
+01648	Staff_Takeshi_Sato_j
+01649	佐藤 豪志
+01650	Staff_Takeshi_Sato_e
+01651	Takeshi Sato
+01652	Staff_BG_ARTIST_j
+01653	BG Artist
+01654	Staff_BG_ARTIST_KATA_j
+01655	背景美術
+01656	Staff_Keiko_Minamoto_j
+01657	源 恵子
+01658	Staff_Keiko_Minamoto_e
+01659	Keiko Minamoto
+01660	Staff_Kaori_Fujii_j
+01661	藤井 香
+01662	Staff_Kaori_Fujii_e
+01663	Kaori Fujii
+01664	Staff_Kyouko_Matsugae_j
+01665	松ヶ枝 恭子
+01666	Staff_Kyouko_Matsugae_e
+01667	Kyouko Matsugae
+01668	Staff_Naoko_Osakabe_j
+01669	小坂部 直子
+01670	Staff_Naoko_Osakabe_e
+01671	Naoko Osakabe
+01672	Staff_Yoshinori_Hishinuma_j
+01673	菱沼 由典
+01674	Staff_Yoshinori_Hishinuma_e
+01675	Yoshinori Hishinuma
+01676	Staff_Junko_Sakurai_j
+01677	櫻井 純子
+01678	Staff_Junko_Sakurai_e
+01679	Junko Sakurai
+01680	Staff_Mayuko_Rokuro_j
+01681	轆轤 雅侑子
+01682	Staff_Mayuko_Rokuro_e
+01683	Mayuko Rokuro
+01684	Staff_CASTING_COOPERATION_j
+01685	CASTING COOPERATION
+01686	Staff_CASTING_COOPERATION_KATA_j
+01687	キャスティング協力
+01688	Staff_Atomic_Monkey_Inc_j
+01689	株式会社アトミックモンキー
+01690	Staff_Atomic_Monkey_Inc_e
+01691	Atomic Monkey Inc.
+01692	Staff_Masahiro_Morinaga_j
+01693	森永 政宏
+01694	Staff_Masahiro_Morinaga_e
+01695	Masahiro Morinaga
+01696	Staff_ENGINEER_j
+01697	ENGINEER
+01698	Staff_ENGINEER_KATA_j
+01699	エンジニア
+01700	Staff_Minoru_Nakayama_j
+01701	中山 穣
+01702	Staff_Minoru_Nakayama_e
+01703	Minoru Nakayama
+01704	Staff_ASSISTANT_ENGINEER_j
+01705	ASSISTANT ENGINEER
+01706	Staff_ASSISTANT_ENGINEER_KATA_j
+01707	アシスタント エンジニア
+01708	Staff_Daisuke_Maeda_j
+01709	前田 大介
+01710	Staff_Daisuke_Maeda_e
+01711	Daisuke Maeda
+01712	Staff_RECORDING_STUDIO_j
+01713	RECORDING STUDIO
+01714	Staff_RECORDING_STUDIO_KATA_j
+01715	収録スタジオ
+01716	Staff_Atomic_Monkey_Malibu_Studio_j
+01717	Atomic Monkey Malibu Studio
+01718	Staff_Atomic_Monkey_Malibu_Studio_e
+01719	Atomic Monkey Malibu Studio
+01720	Staff_SCRIPT_PRINT_j
+01721	SCRIPT PRINT
+01722	Staff_SCRIPT_PRINT_KATA_j
+01723	収録台本
+01724	Staff_JC2_j
+01725	株式会社ジェーシーツー
+01726	Staff_JC2_e
+01727	JC2
+01728	Staff_Akio_Takai_j
+01729	高井 明雄
+01730	Staff_Akio_Takai_e
+01731	Akio Takai
+01732	Staff_VOICE_DIRECTOR_j
+01733	VOICE DIRECTOR
+01734	Staff_VOICE_DIRECTOR_KATA_j
+01735	ボイスディレクター
+01736	Staff_Akihito_Kumagawa_j
+01737	熊川 秋人
+01738	Staff_Akihito_Kumagawa_e
+01739	Akihito Kumagawa
+01740	Staff_VOICE_EFFECT_j
+01741	VOICE EFFECT
+01742	Staff_VOICE_EFFECT_KATA_j
+01743	ボイスエフェクト
+01744	Staff_Norichika_Sato_j
+01745	佐藤 ノリチカ
+01746	Staff_Norichika_Sato_e
+01747	Norichika Sato
+01748	Staff_SE_KATA_j
+01749	SE
+01750	Staff_PROCYON_STUDIO_j
+01751	有限会社プロキオン・スタジオ
+01752	Staff_Junya_Kuroda_j
+01753	黒田 淳也
+01754	Staff_Junya_Kuroda_e
+01755	Mitsuda Yasunori
+01756	Staff_Composition_ringtone_j
+01757	Composition ringtone
+01758	Staff_Composition_ringtone_KATA_j
+01759	携帯着信音作曲
+01760	Staff_Mitsuda_Yasunori_j
+01761	光田 康典
+01762	Staff_Mitsuda_Yasunori_e
+01763	Mitsuda Yasunori
+01764	Staff_GUEST_SCENARIO_j
+01765	GUEST SCENARIO
+01766	Staff_GUEST_SCENARIO_KATA_j
+01767	ゲストシナリオ
+01768	Staff_Makoto_Kedouin_j
+01769	祁答院 慎
+01770	Staff_Makoto_Kedouin_e
+01771	Makoto Kedouin
+01772	Staff_Mafia_Kajita_j
+01773	マフィア梶田
+01774	Staff_Mafia_Kajita_e
+01775	Mafia Kajita
+01776	Staff_GUEST_ILLUSTRATOR_j
+01777	GUEST ILLUSTRATOR
+01778	Staff_GUEST_ILLUSTRATOR_KATA_j
+01779	ゲストイラストレーター
+01780	Staff_Tomomi_Kobayashi_j
+01781	小林 智美
+01782	Staff_Tomomi_Kobayashi_e
+01783	Tomomi Kobayashi
+01784	Staff_Meru_Kishida_j
+01785	岸田 メル
+01786	Staff_Meru_Kishida_e
+01787	Meru Kishida
+01788	Staff_Noisy_Ito_j
+01789	いとう のいぢ
+01790	Staff_Noisy_Ito_e
+01791	Noisy Ito
+01792	Staff_Jin_Kobayashi_j
+01793	小林 尽
+01794	Staff_Jin_Kobayashi_e
+01795	Jin Kobayashi
+01796	Staff_Nao_Shirahane_j
+01797	白羽 奈尾
+01798	Staff_Nao_Shirahane_e
+01799	Nao Shirahane
+01800	Staff_KEI_j
+01801	ＫＥI
+01802	Staff_KEI_e
+01803	KEI
+01804	Staff_Masami_Ohbari_j
+01805	大張 正己
+01806	Staff_Masami_Ohbari_e
+01807	Masami Ohbari
+01808	Staff_Sawaki_Takeyasu_j
+01809	竹安 佐和記
+01810	Staff_Sawaki_Takeyasu_e
+01811	Sawaki Takeyasu
+01812	Staff_Raita_Kazama_j
+01813	風間 雷太
+01814	Staff_Raita_Kazama_e
+01815	Raita Kazama
+01816	Staff_Natsuki_Takaya_j
+01817	高屋 奈月
+01818	Staff_Natsuki_Takaya_e
+01819	Natsuki Takaya
+01820	Staff_Lily_Hoshino_j
+01821	星野 リリィ
+01822	Staff_Lily_Hoshino_e
+01823	Lily Hoshino
+01824	Staff_Sakuya_Kamishiro_j
+01825	神城 咲弥
+01826	Staff_Sakuya_Kamishiro_e
+01827	Sakuya Kamishiro
+01828	Staff_Blue_Asakura_x_pu2_j
+01829	朝倉ブルー × pu2
+01830	Staff_Blue_Asakura_x_pu2_e
+01831	Blue Asakura x pu2
+01832	Staff_Fukudada_j
+01833	フクダーダ
+01834	Staff_Fukudada_e
+01835	Fukudada
+01836	Staff_Sentaro_Dasoku_j
+01837	蛇足 せんたろう
+01838	Staff_Sentaro_Dasoku_e
+01839	Sentaro Dasoku
+01840	Staff_Madokaranigeru_j
+01841	窓から逃げる
+01842	Staff_Madokaranigeru_e
+01843	Madokaranigeru
+01844	Staff_Shiori_Furukawa_j
+01845	ふるかわ しおり
+01846	Staff_Shiori_Furukawa_e
+01847	Shiori Furukawa
+01848	Staff_Aoi_Nishimata_j
+01849	西又 葵
+01850	Staff_Aoi_Nishimata_e
+01851	Aoi Nishimata
+01852	Staff_Daisuke_Ishiwatari_j
+01853	石渡 太輔
+01854	Staff_Daisuke_Ishiwatari_e
+01855	Daisuke Ishiwatari
+01856	Staff_Toshimichi_Mori_j
+01857	森 利道
+01858	Staff_Toshimichi_Mori_e
+01859	Toshimichi Mori
+01860	Staff_Yuuki_Kato_j
+01861	加藤 勇樹
+01862	Staff_Yuuki_Kato_e
+01863	Yuuki Kato
+01864	Staff_Hiromi_Kageyama_j
+01865	影山 博美
+01866	Staff_Hiromi_Kageyama_e
+01867	Hiromi Kageyama
+01868	Staff_Konomi_Higuchi_j
+01869	樋口 このみ
+01870	Staff_Konomi_Higuchi_e
+01871	Konomi Higuchi
+01872	Staff_Sumetagikohaku_j
+01873	すめらぎ琥珀
+01874	Staff_Sumetagikohaku_e
+01875	Sumetagikohaku
+01876	Staff_Yomi_Sarachi_j
+01877	さらち よみ
+01878	Staff_Yomi_Sarachi_e
+01879	Yomi Sarachi
+01880	Staff_Ryo_Kanai_j
+01881	哉ヰ 涼
+01882	Staff_Ryo_Kanai_e
+01883	Ryo Kanai
+01884	Staff_DEBUGGING_STAFF_j
+01885	DEBUGGING STAFF
+01886	Staff_DEBUGGING_STAFF_e
+01887	DEBUGGING STAFF
+01888	Staff_DEBUGGING_STAFF_KATA_j
+01889	デバッグ
+01890	Staff_DIGITAL_Hearts_j
+01891	株式会社デジタルハーツ
+01892	Staff_DIGITAL_Hearts_e
+01893	DIGITAL Hearts
+01894	Staff_Usagawa_Kyohei_j
+01895	宇佐川 恭兵
+01896	Staff_Usagawa_Kyohei_e
+01897	Usagawa Kyohei
+01898	Staff_Kawano_Shohei_j
+01899	川野 祥平
+01900	Staff_Kawano_Shohei_e
+01901	Kawano Shohei
+01902	Staff_Nishi_Yudai_j
+01903	西 雄大
+01904	Staff_Nishi_Yudai_e
+01905	Nishi Yudai
+01906	Staff_Hosono_Kazuyuki_j
+01907	細野 和之
+01908	Staff_Hosono_Kazuyuki_e
+01909	Hosono Kazuyuki
+01910	Staff_PUBLIC_RELATIONS_j
+01911	PUBLIC RELATIONS
+01912	Staff_PUBLIC_RELATIONS_e
+01913	PUBLIC RELATIONS
+01914	Staff_PUBLIC_RELATIONS_KATA_j
+01915	広報
+01916	Staff_Koji_Nagata_j
+01917	永田 厚二
+01918	Staff_Koji_Nagata_e
+01919	Koji Nagata
+01920	Staff_Nobuaki_Fukushima_j
+01921	福島 伸明
+01922	Staff_Nobuaki_Fukushima_e
+01923	Nobuaki Fukushima
+01924	Staff_Masashi_Mineshima_j
+01925	峯嶌 将史
+01926	Staff_Masashi_Mineshima_e
+01927	Masashi Mineshima
+01928	Staff_Takaomi_Kaneko_j
+01929	金子 宝巨
+01930	Staff_Takaomi_Kaneko_e
+01931	Takaomi Kaneko
+01932	Staff_Mika_Suzuki_j
+01933	鈴木 美香
+01934	Staff_Mika_Suzuki_e
+01935	Mika Suzuki
+01936	Staff_Isako_Tsuburai_j
+01937	粒来 伊佐子
+01938	Staff_Isako_Tsuburai_e
+01939	Isako Tsuburai
+01940	Staff_Hiroki_Monda_j
+01941	門田 大樹
+01942	Staff_Hiroki_Monda_e
+01943	Hiroki Monda
+01944	Staff_Koichi_Shimizu_j
+01945	清水 幸一
+01946	Staff_Koichi_Shimizu_e
+01947	Koichi Shimizu
+01948	Staff_Masaru_Akiyama_j
+01949	秋山 勝
+01950	Staff_Masaru_Akiyama_e
+01951	Masaru Akiyama
+01952	Staff_AD_DESIGN_j
+01953	AD DESIGN
+01954	Staff_AD_DESIGN_e
+01955	AD DESIGN
+01956	Staff_AD_DESIGN_KATA_j
+01957	アドデザイン
+01958	Staff_Exmind_Inc_j
+01959	株式会社エクスマインド
+01960	Staff_Exmind_Inc_e
+01961	Exmind, Inc.
+01962	Staff_Masako_Matsumoto_j
+01963	松本 正子
+01964	Staff_Masako_Matsumoto_e
+01965	Masako Matsumoto
+01966	Staff_Naoko_Abe_j
+01967	阿部 奈保子
+01968	Staff_Naoko_Abe_e
+01969	Naoko Abe
+01970	Staff_Ryoko_Tashiro_j
+01971	田代 涼子
+01972	Staff_Ryoko_Tashiro_e
+01973	Ryoko Tashiro
+01974	Staff_Yuka_Mori_j
+01975	森 友香
+01976	Staff_Yuka_Mori_e
+01977	Yuka Mori
+01978	Staff_THANK_YOU_j
+01979	THANK YOU
+01980	Staff_THANK_YOU_e
+01981	THANK YOU
+01982	Staff_THANK_YOU_KATA_j
+01983	協力
+01984	Staff_Shinichi_Doi_j
+01985	土井 信一 
+01986	Staff_Shinichi_Doi_e
+01987	Shinichi Doi
+01988	Staff_Kenji_Miyakawa_j
+01989	宮川 賢治 
+01990	Staff_Kenji_Miyakawa_e
+01991	Kenji Miyakawa
+01992	Staff_Akihiko_Ohyama_j
+01993	大山 顕彦 
+01994	Staff_Akihiko_Ohyama_e
+01995	Akihiko Ohyama
+01996	Staff_Tatsuro_Matsunaga_j
+01997	松永 達郎 
+01998	Staff_Tatsuro_Matsunaga_e
+01999	Tatsuro Matsunaga
+02000	Staff_Kenji_Ojio_j
+02001	小塩 賢二郎
+02002	Staff_Kenji_Ojio_e
+02003	Kenji Ojio
+02004	Staff_Atsushi_Kobayashi_j
+02005	小林 篤史
+02006	Staff_Atsushi_Kobayashi_e
+02007	Atsushi Kobayashi
+02008	Staff_Yhoshihisa_Godo_j
+02009	後堂 善司久
+02010	Staff_Yhoshihisa_Godo_e
+02011	Yhoshihisa Godo
+02012	Staff_Sigyohakase_j
+02013	シギョー博士
+02014	Staff_Sigyohakase_e
+02015	Sigyohakase
+02016	Staff_otoko_AGRS_j
+02017	男AGRS
+02018	Staff_otoko_AGRS_e
+02019	otoko AGRS
+02020	Staff_umin_j
+02021	うーみん
+02022	Staff_umin_e
+02023	umin
+02024	Staff_Tsuneki_Hara_j
+02025	原 常樹
+02026	Staff_Tsuneki_Hara_e
+02027	Tsuneki Hara
+02028	Staff_Xecs_j
+02029	Xecs
+02030	Staff_Xecs_e
+02031	Xecs
+02032	Staff_tarji_j
+02033	タージ
+02034	Staff_tarji_e
+02035	tarji
+02036	Staff_Taisouno_Sensei_j
+02037	体操の先生
+02038	Staff_Taisouno_Sensei_e
+02039	Taisouno Sensei
+02040	Staff_Arc_System_ALL_STAFFS_j
+02041	Arc System Works ALL STAFFS
+02042	Staff_Naoji_j
+02043	直司
+02044	Staff_Naoji_e
+02045	Naoji
+02046	Staff_THEME_SONG_j
+02047	THEME SONG
+02048	Staff_THEME_SONG_KATA_j
+02049	主題歌
+02050	Staff_soshitetsukihakagayaku_j
+02051	そして月は輝く
+02052	Staff_SONG_j
+02053	SONG
+02054	Staff_SONG_KATA_j
+02055	歌
+02056	Staff_Saori_Hayami_j
+02057	早見 沙織
+02058	Staff_Saori_Hayami_e
+02059	Saori Hayami
+02060	Staff_WORDS_j
+02061	WORDS
+02062	Staff_WORDS_KATA_j
+02063	作詞
+02064	Staff_Saki_Toyama_j
+02065	遠山 沙姫
+02066	Staff_Saki_Toyama_e
+02067	Saki Toyama
+02068	Staff_MUSIC_j
+02069	MUSIC
+02070	Staff_MUSIC_KATA_j
+02071	作曲
+02072	Staff_Kenji_Ito_j
+02073	伊藤 賢治
+02074	Staff_Kenji_Ito_e
+02075	Kenji Ito
+02076	Staff_FEATURED_SONGS_j
+02077	FEATURED SONGS
+02078	Staff_FEATURED_SONGS_KATA_j
+02079	挿入歌
+02080	Staff_okoro_ha toki_wo_koete_-GETSUEI MIX-_j
+02081	心は時空を超えて -GETSUEI MIX-
+02082	Staff_okoro_ha toki_wo_koete_-GETSUEI MIX-_e
+02083	okoro ha toki wo koete -GETSUEI MIX-
+02084	Staff_SONG/WORDS/MUSIC_j
+02085	SONG/WORDS/MUSIC
+02086	Staff_SONG/WORDS/MUSIC_KATA_j
+02087	歌/作詞/作曲
+02088	Staff_yukana_j
+02089	yukana
+02090	Staff_yukana_e
+02091	yukana
+02092	Staff_FEATURED_SONGS_j
+02093	FEATURED SONGS
+02094	Staff_FEATURED_SONGS_KATA_j
+02095	挿入歌
+02096	Staff_The_Moon_-lucent rue-_j
+02097	The Moon -lucent rue-
+02098	Staff_The_Moon_-lucent rue-_e
+02099	The Moon -lucent rue-
+02100	Staff_SONG/WORDS/MUSIC_j
+02101	SONG/WORDS/MUSIC
+02102	Staff_SONG/WORDS/MUSIC_KATA_j
+02103	歌/作詞/作曲
+02104	Staff_yukana_j
+02105	yukana
+02106	Staff_yukana_e
+02107	yukana
+02108	Staff_FEATURED_SONGS_j
+02109	FEATURED SONGS
+02110	Staff_FEATURED_SONGS_KATA_j
+02111	挿入歌
+02112	Staff_The_Moon_-lucent lune-_j
+02113	The Moon -lucent lune-
+02114	Staff_The_Moon_-lucent lune-_e
+02115	The Moon -lucent lune-
+02116	Staff_SONG/WORDS/MUSIC_j
+02117	SONG/WORDS/MUSIC
+02118	Staff_SONG/WORDS/MUSIC_KATA_j
+02119	歌/作詞/作曲
+02120	Staff_yukana_j
+02121	yukana
+02122	Staff_yukana_e
+02123	yukana
+02124	Staff_FEATURED_SONGS_j
+02125	FEATURED MUSIC
+02126	Staff_FEATURED_SONGS_KATA_j
+02127	挿入歌
+02128	Staff_Battlefield_of_the_dusk_j
+02129	Battlefield of the dusk
+02130	Staff_Battlefield_of_the_dusk_e
+02131	Battlefield of the dusk
+02132	Staff_MUSIC_j
+02133	MUSIC
+02134	Staff_MUSIC_KATA_j
+02135	作曲
+02136	Staff_Daisuke_Ishiwatari_j
+02137	石渡 太輔
+02138	Staff_Daisuke_Ishiwatari_e
+02139	Daisuke Ishiwatari
+02140	Staff_ARRANGEMENT_j
+02141	ARRANGEMENT
+02142	Staff_ARRANGEMENT_KATA_j
+02143	編曲
+02144	Staff_Norichika_Sato_j
+02145	佐藤 ノリチカ
+02146	Staff_Norichika_Sato_e
+02147	Norichika Sato
+02148	Staff_MUSIC_j
+02149	MUSIC
+02150	Staff_GUITAR_j
+02151	ギター
+02152	Staff_Toshihiro_Kajihara_j
+02153	梶原 稔広
+02154	Staff_Toshihiro_Kajihara_e
+02155	Toshihiro Kajihara
+02156	Staff_FEATURED_SONGS_j
+02157	FEATURED MUSIC
+02158	Staff_FEATURED_SONGS_KATA_j
+02159	挿入曲
+02160	Staff_Satsuki's_Piano_j
+02161	さつきのピアノ
+02162	Staff_Satsuki's_Piano_e
+02163	Satsuki's Piano
+02164	Staff_MUSIC_j
+02165	MUSIC
+02166	Staff_MUSIC_KATA_j
+02167	作曲
+02168	Staff_Yuichi_Ibaraki_j
+02169	茨木 祐一
+02170	Staff_Yuichi_Ibaraki_e
+02171	Yuichi Ibaraki
+02172	Staff_ARRANGEMENT_j
+02173	ARRANGEMENT
+02174	Staff_ARRANGEMENT_KATA_j
+02175	編曲
+02176	Staff_Kenji_Ito_j
+02177	伊藤 賢治
+02178	Staff_Kenji_Ito_e
+02179	Kenji Ito
+02180	Staff_FEATURED_SONGS_j
+02181	FEATURED SONGS
+02182	Staff_FEATURED_SONGS_KATA_j
+02183	挿入歌
+02184	Staff_FEATURED_MELODY_KATA_j
+02185	挿入曲
+02186	Staff_erg_j
+02187	ergØ
+02188	Staff_erg_e
+02189	ergØ
+02190	Staff_SONG_j
+02191	SONG
+02192	Staff_SONG_KATA_j
+02193	歌
+02194	Staff_elcarim_j
+02195	eｌcarim
+02196	Staff_elcarim_e
+02197	eｌcarim
+02198	Staff_WORDS_j
+02199	WORDS
+02200	Staff_WORDS_KATA_j
+02201	作詞
+02202	Staff_yura_j
+02203	yura
+02204	Staff_yura_e
+02205	yura
+02206	Staff_MUSIC_j
+02207	MUSIC
+02208	Staff_MUSIC_KATA_j
+02209	作曲
+02210	Staff_Kenji_Ito_j
+02211	伊藤 賢治
+02212	Staff_Kenji_Ito_e
+02213	Kenji Ito
+02214	Staff_ARRANGEMENT_j
+02215	ARRANGEMENT
+02216	Staff_ARRANGEMENT_KATA_j
+02217	編曲
+02218	Staff_Noriyuki_Kamikura_j
+02219	上倉 紀行
+02220	Staff_Noriyuki_Kamikura_e
+02221	Noriyuki Kamikura
+02222	Staff_RECORD_j
+02223	RECORD
+02224	Staff_RECORD_KATA_j
+02225	録音
+02226	Staff_Kenji_Nakai_PROCYON_j
+02227	Kenji Nakai・PROCYON STUDIO
+02228	Staff_Kenji_Nakai_PROCYON_e
+02229	Kenji Nakai・PROCYON STUDIO
+02230	Staff_VOICING_j
+02231	VOICING
+02232	Staff_VOICING_KATA_j
+02233	整音
+02234	Staff_Kenji_Nakai_Sonic_j
+02235	Kenji Nakai・Sonic Lodge Studio
+02236	Staff_Kenji_Nakai_Sonic_e
+02237	Kenji Nakai・Sonic Lodge Studio (Los Angels)
+02238	Staff_LosAngels_j
+02239	(Los Angels)
+02240	Staff_LosAngels_e
+02241	Kenji Nakai・Sonic Lodge Studio (Los Angels)
+02242	Staff_PRODUCER_j
+02243	PRODUCER
+02244	Staff_PRODUCER_KATA_j
+02245	プロデューサー
+02246	Staff_Arc_System_Works1_j
+02247	Arc System Works
+02248	Staff_Arc_System_Works1_e
+02249	Arc System Works
+02250	Staff_Toshimichi_Mori_j
+02251	森 利道
+02252	Staff_Toshimichi_Mori_e
+02253	Toshimichi Mori
+02254	Staff_EXECUTIVE_PRODUCER_KATA_j
+02255	総合プロデューサー
+02256	Staff_Arc_System_Works2_j
+02257	Arc System Works
+02258	Staff_Arc_System_Works2_e
+02259	Arc System Works
+02260	Staff_Minoru_Kidooka_j
+02261	木戸岡　稔
+02262	Staff_Minoru_Kidooka_e
+02263	Minoru Kidooka
+02264	Staff_Original_j
+02265	Original
+02266	Staff_Original_KATA_j
+02267	原作
+02268	Staff_Tomokazu_Sugita/Hajike_Odate_j
+02269	杉田 智和 ・ 御立弾
+02270	Staff_Tomokazu_Sugita/Hajike_Odate_e
+02271	Tomokazu Sugita/Hajike Odate
+02272	Staff_SEISAKU_TYOSAKU_j
+02273	製作・著作
+02274	Staff_Arc_System_Works_Co_Ltd_j
+02275	アークシステムワークス株式会社
+02276	Staff_Arc_System_Works_Co_Ltd_e
+02277	Arc System Works Co.,Ltd
+02278	Staff_Arc_Logo_j
+02279	アーク　ロゴ入ります
+02280	Staff_HANBAI_PROMO_j
+02281	販売・プロモーション
+02282	Staff_NHN_j
+02283	NHN PlayArt
+02284	Staff_Hangame_j
+02285	Hangame
+02286	Staff_nhn_hangame_bgwhite_j
+02287	NHNとハンゲームまとめた画像
+02288	
+02289	/// End Of Text
+02290	
+02291	/// End Of Text
