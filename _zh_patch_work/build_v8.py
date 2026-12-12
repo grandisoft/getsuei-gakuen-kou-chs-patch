@@ -48,6 +48,8 @@ MAX_H = int(os.environ.get("V8_MAX_H", "2048"))
 # 按 4096 算的，游戏按 2048 采样时会取到错误位置（画面上只剩零星几个字）。
 # V8_FLAT=1：丢掉原字形位置，从 y=1 紧凑重排全部译文用字，保证塞进 2048。
 FLAT = os.environ.get("V8_FLAT") == "1"
+# V8_KEEP_ORIG=1：图集尺寸严格沿用原版，不允许放大（只允许缩字号）。
+KEEP_ORIG = os.environ.get("V8_KEEP_ORIG") == "1"
 STROKE = 2
 
 
@@ -145,9 +147,14 @@ def rows_for(cells, width):
 
 def layout(chars, W, H, bottom, luts, max_size=40):
     cands = []
-    for c in ((W, H), (min(MAX_W, max(W, 1024)), MAX_H), (MAX_W, MAX_H)):
-        if c not in cands:
-            cands.append(c)
+    if KEEP_ORIG:
+        # 图集尺寸与原版保持一致（不放大）。宁可回退字号，也不给引擎一个
+        # 它没见过的图集尺寸 —— 2026-12-12 的竖条纹缺陷正是 enlargement 引起。
+        cands.append((W, H))
+    else:
+        for c in ((W, H), (min(MAX_W, max(W, 1024)), MAX_H), (MAX_W, MAX_H)):
+            if c not in cands:
+                cands.append(c)
     # 优先用原版字号（abc f32@16，全部 237 包都是 42）；字号定了再看能否
     # 收紧行距挤进 1024x2048 —— 行距下限按**实测字墨范围**算（墨底-墨顶+3），
     # 压得再紧也不会让相邻两行的笔画相碰。

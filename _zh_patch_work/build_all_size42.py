@@ -25,9 +25,9 @@ import build_v8 as v8
 
 GAME = os.path.dirname(HERE)
 DEP = os.path.join(GAME, "data", "story", "text", "jpn")
-OUT = os.path.join(HERE, "out", "zh_all_v8_s42b")
-DIR_A = os.path.join(HERE, "out", "_s42_a2")
-DIR_B = os.path.join(HERE, "out", "_s42_b2")
+OUT = os.environ.get("S42_OUT", os.path.join(HERE, "out", "zh_all_v8_s42b"))
+DIR_A = os.environ.get("S42_A", os.path.join(HERE, "out", "_s42_a2"))
+DIR_B = os.environ.get("S42_B", os.path.join(HERE, "out", "_s42_b2"))
 
 PAT = re.compile(r"atlas (\d+)x(\d+)->(\d+)x(\d+)\s+size=(\d+)")
 TARGET = 42

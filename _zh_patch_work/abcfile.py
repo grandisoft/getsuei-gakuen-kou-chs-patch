@@ -44,7 +44,15 @@ def parse(abc, ah):
     if rest < 56 or rest % STRIDE:
         raise ValueError("stride mismatch: rest=%d" % rest)
     k = rest // STRIDE
-    if not _quad_ok(abc, rs, ah) or not _quad_ok(abc, rs + (k - 1) * REC, ah):
+
+    def _degenerate(o):
+        # 重排（V8_FLAT）后 gid 0 是 1x1 的透明占位单元，不是 45x49 的字格。
+        x0, y0, x1, y1 = struct.unpack_from("<4f", abc, o)
+        return (0 <= x0 < x1 <= 1.0001 and 0 <= y0 < y1 <= 1.0001
+                and (y1 - y0) * ah <= 2.0 and (x1 - x0) * ah <= 2.0)
+
+    ok0 = _quad_ok(abc, rs, ah) or _degenerate(rs)
+    if not ok0 or not _quad_ok(abc, rs + (k - 1) * REC, ah):
         raise ValueError("glyph records do not look valid")
     if struct.unpack_from("<H", abc, rs - 2)[0] != 0:
         raise ValueError("trailer terminator is not zero")

@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.join(HERE, "patch_project"))
 from patch_tools import parse_fpac  # noqa: E402
 import build_baked as bb            # noqa: E402
 
-OUT = os.path.join(HERE, "out", "zh_all_v8")
+OUT = os.environ.get("CRG_OUT", os.path.join(HERE, "out", "zh_all_v8"))
 
 
 def pool(atf):

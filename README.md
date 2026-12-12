@@ -1,7 +1,7 @@
 # Getsuei Gakuen -kou- 简体中文补丁
 
 《月英学园 -浩-》全剧本简体中文补丁：237 个剧本包全部汉化，约 62 万汉字，
-日文残留 0 条。字体重新烘焙，字号与原版一致（42 号）。
+日文残留 0 条。字体重新烘焙，字号与原版一致（42 号），图集尺寸与原版逐包一致。
 
 ## 直接安装
 
@@ -25,13 +25,21 @@
 需要 Python 3.13 与 `numpy` / `Pillow` / `fontTools`。工作目录为 `_zh_patch_work`。
 
 ```
-python build_all_size42.py
-python verify_size42.py
+V8_KEEP_ORIG=1 python build_all_size42.py
+V8_KEEP_ORIG=1 python fix_size42_rest.py
+python verify_keeporig.py
 CHECK_ALL=1 python check_rendered_glyphs.py
 ```
 
-`build_all_size42.py` 只用当前已部署的 `string.atf` 作文本源，只重建字体，
-不会改动任何译文文字。最终产物在 `_zh_patch_work/out/zh_all_v8_s42b`。
+- `build_all_size42.py` 只用当前已部署的 `string.atf` 作文本源，只重建字体，
+  不会改动任何译文文字；产物在 `out/zh_keeporig`。
+- `V8_KEEP_ORIG=1` 强制每个包的图集尺寸与**原版完全一致**（只允许缩字号，不允许放大）。
+  这条是硬约束：引擎按包缓存首次加载的图集尺寸，图集一旦比原版高，新字形就会落到
+  它不认的区域，表现为「整格高、宽度与灰阶各异的竖向条码」。宁可回退字号也不能改尺寸。
+- `fix_size42_rest.py` 处理原版图集装不下中文全字表、42 号在物理上做不到的 10 个包。
+- `verify_keeporig.py` 校验三项：图集尺寸与原版一致、`string.atf` 与已部署版逐字节相同、
+  abc 头部常量区未变。
+- `check_rendered_glyphs.py` 按字形索引回查图集像素，确保没有一个用字是空白。
 
 ## 目录说明
 
@@ -44,5 +52,14 @@ CHECK_ALL=1 python check_rendered_glyphs.py
 
 ## 已知限制
 
-三个包受 1024×2048 图集容量限制，字号略小于 42：`text_14_02_rr`（40）、
-`text_15_04_st`（38）、`text_15_03_st`（36）。其余 234 包均为原版 42 号。
+10 个包的原版图集容量装不下中文全字表，在保持图集尺寸不变的前提下字号略小于 42：
+
+| 包 | 字号 | 包 | 字号 |
+|---|---|---|---|
+| `text_14_02_rr` | 40 | `text_10_4-04` | 41 |
+| `text_15_04_st` | 38 | `text_10_7-02` | 41 |
+| `text_15_03_st` | 36 | `text_11_1-05_er` | 40 |
+| `text_10_1-05` | 38 | `text_30_05` | 40 |
+| `text_10_4-06` | 38 | `text_30_03` | 38 |
+
+其余 227 包均为原版 42 号。
